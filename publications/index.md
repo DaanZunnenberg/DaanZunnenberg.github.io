@@ -30,10 +30,10 @@ body_class: publications-index
   <p class="pub-authors">Daan Zunnenberg &amp; Alexander D&uuml;rre</p>
   <p class="pub-venue">Unpublished manuscript</p>
   <div class="readme-toggle">
-    <button type="button" class="readme-summary" aria-expanded="false">
+    <button type="button" class="readme-summary" aria-expanded="false" aria-controls="pub-abstract-tukey-depth">
       <span class="label-open">+ Show abstract</span><span class="label-close">&minus; Hide abstract</span>
     </button>
-    <div class="readme-collapse">
+    <div class="readme-collapse" id="pub-abstract-tukey-depth">
       <div class="readme">
         <p>
           We extend the theory of Tukey depth to the setting of absolutely regular (\(\beta\)-mixing) stochastic
@@ -57,10 +57,10 @@ body_class: publications-index
   <p class="pub-authors">Daan Zunnenberg &amp; Alexander D&uuml;rre</p>
   <p class="pub-venue">Unpublished manuscript</p>
   <div class="readme-toggle">
-    <button type="button" class="readme-summary" aria-expanded="false">
+    <button type="button" class="readme-summary" aria-expanded="false" aria-controls="pub-abstract-mmi-1">
       <span class="label-open">+ Show abstract</span><span class="label-close">&minus; Hide abstract</span>
     </button>
-    <div class="readme-collapse">
+    <div class="readme-collapse" id="pub-abstract-mmi-1">
       <div class="readme">
         <p>
           This article establishes maximal moment inequalities for random variables satisfying absolute
@@ -84,10 +84,10 @@ body_class: publications-index
   <p class="pub-authors">Daan Zunnenberg &amp; Alexander D&uuml;rre</p>
   <p class="pub-venue">Unpublished manuscript</p>
   <div class="readme-toggle">
-    <button type="button" class="readme-summary" aria-expanded="false">
+    <button type="button" class="readme-summary" aria-expanded="false" aria-controls="pub-abstract-mmi-2">
       <span class="label-open">+ Show abstract</span><span class="label-close">&minus; Hide abstract</span>
     </button>
-    <div class="readme-collapse">
+    <div class="readme-collapse" id="pub-abstract-mmi-2">
       <div class="readme">
         <p>
           This article gives a uniform moment inequality for empirical processes indexed by measurable functions
@@ -110,10 +110,10 @@ body_class: publications-index
   <p class="pub-authors">Harsh Choudhary, Charlotte Dombrowsky, Bruno Eijsvoogel, Hermen Jan Hupkes, Vincent van der Knaap, Erwin Luesink, Brady Metherall, Michael Muskulus, Silke Rice, Pietro Stagnaro &amp; Daan Zunnenberg</p>
   <p class="pub-venue">Proceedings of the Study Group Mathematics with Industry</p>
   <div class="readme-toggle">
-    <button type="button" class="readme-summary" aria-expanded="false">
+    <button type="button" class="readme-summary" aria-expanded="false" aria-controls="pub-abstract-rf-ops">
       <span class="label-open">+ Show abstract</span><span class="label-close">&minus; Hide abstract</span>
     </button>
-    <div class="readme-collapse">
+    <div class="readme-collapse" id="pub-abstract-rf-ops">
       <div class="readme">
         <p>
           Software defined radios spread over a region can act as a single antenna array, provided they are
@@ -151,10 +151,10 @@ body_class: publications-index
   <p class="pub-authors">Yicong Lin &amp; Andr&eacute; Lucas</p>
   <p class="pub-venue">Tinbergen Institute Discussion Paper No. TI 2025-027/III</p>
   <div class="readme-toggle">
-    <button type="button" class="readme-summary" aria-expanded="false">
+    <button type="button" class="readme-summary" aria-expanded="false" aria-controls="pub-abstract-finloc">
       <span class="label-open">+ Show abstract</span><span class="label-close">&minus; Hide abstract</span>
     </button>
-    <div class="readme-collapse">
+    <div class="readme-collapse" id="pub-abstract-finloc">
       <div class="readme">
         <p>
           We introduce a new class of location-scale models for dynamic functional data in arbitrary but fixed

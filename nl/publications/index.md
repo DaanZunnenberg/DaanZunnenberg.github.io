@@ -30,10 +30,10 @@ body_class: publications-index
   <p class="pub-authors">Daan Zunnenberg &amp; Alexander D&uuml;rre</p>
   <p class="pub-venue">Niet-gepubliceerd manuscript</p>
   <div class="readme-toggle">
-    <button type="button" class="readme-summary" aria-expanded="false">
+    <button type="button" class="readme-summary" aria-expanded="false" aria-controls="pub-abstract-tukey-depth">
       <span class="label-open">+ Toon samenvatting</span><span class="label-close">&minus; Verberg samenvatting</span>
     </button>
-    <div class="readme-collapse">
+    <div class="readme-collapse" id="pub-abstract-tukey-depth">
       <div class="readme">
         <p>
           We breiden de theorie van Tukey depth uit naar de setting van absoluut reguliere (\(\beta\)-mixing)
@@ -58,10 +58,10 @@ body_class: publications-index
   <p class="pub-authors">Daan Zunnenberg &amp; Alexander D&uuml;rre</p>
   <p class="pub-venue">Niet-gepubliceerd manuscript</p>
   <div class="readme-toggle">
-    <button type="button" class="readme-summary" aria-expanded="false">
+    <button type="button" class="readme-summary" aria-expanded="false" aria-controls="pub-abstract-mmi-1">
       <span class="label-open">+ Toon samenvatting</span><span class="label-close">&minus; Verberg samenvatting</span>
     </button>
-    <div class="readme-collapse">
+    <div class="readme-collapse" id="pub-abstract-mmi-1">
       <div class="readme">
         <p>
           Dit artikel leidt maximale momentongelijkheden af voor stochastische variabelen die absolute
@@ -86,10 +86,10 @@ body_class: publications-index
   <p class="pub-authors">Daan Zunnenberg &amp; Alexander D&uuml;rre</p>
   <p class="pub-venue">Niet-gepubliceerd manuscript</p>
   <div class="readme-toggle">
-    <button type="button" class="readme-summary" aria-expanded="false">
+    <button type="button" class="readme-summary" aria-expanded="false" aria-controls="pub-abstract-mmi-2">
       <span class="label-open">+ Toon samenvatting</span><span class="label-close">&minus; Verberg samenvatting</span>
     </button>
-    <div class="readme-collapse">
+    <div class="readme-collapse" id="pub-abstract-mmi-2">
       <div class="readme">
         <p>
           Dit artikel geeft een uniforme momentongelijkheid voor empirische processen die geïndexeerd worden
@@ -113,10 +113,10 @@ body_class: publications-index
   <p class="pub-authors">Harsh Choudhary, Charlotte Dombrowsky, Bruno Eijsvoogel, Hermen Jan Hupkes, Vincent van der Knaap, Erwin Luesink, Brady Metherall, Michael Muskulus, Silke Rice, Pietro Stagnaro &amp; Daan Zunnenberg</p>
   <p class="pub-venue">Proceedings of the Study Group Mathematics with Industry</p>
   <div class="readme-toggle">
-    <button type="button" class="readme-summary" aria-expanded="false">
+    <button type="button" class="readme-summary" aria-expanded="false" aria-controls="pub-abstract-rf-ops">
       <span class="label-open">+ Toon samenvatting</span><span class="label-close">&minus; Verberg samenvatting</span>
     </button>
-    <div class="readme-collapse">
+    <div class="readme-collapse" id="pub-abstract-rf-ops">
       <div class="readme">
         <p>
           Software defined radios die over een gebied verspreid zijn kunnen samen als één antennearray werken,
@@ -155,10 +155,10 @@ body_class: publications-index
   <p class="pub-authors">Yicong Lin &amp; Andr&eacute; Lucas</p>
   <p class="pub-venue">Tinbergen Institute Discussion Paper No. TI 2025-027/III</p>
   <div class="readme-toggle">
-    <button type="button" class="readme-summary" aria-expanded="false">
+    <button type="button" class="readme-summary" aria-expanded="false" aria-controls="pub-abstract-finloc">
       <span class="label-open">+ Toon samenvatting</span><span class="label-close">&minus; Verberg samenvatting</span>
     </button>
-    <div class="readme-collapse">
+    <div class="readme-collapse" id="pub-abstract-finloc">
       <div class="readme">
         <p>
           We introduceren een nieuwe klasse location-scale-modellen voor dynamische functionele data in
