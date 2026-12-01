@@ -1743,6 +1743,12 @@ a:hover { color: var(--blue-300); }
   text-decoration: underline;
 }
 
+.readme-summary:focus-visible {
+  outline: 2px solid var(--blue-400);
+  outline-offset: 3px;
+  border-radius: 1px;
+}
+
 .readme-summary .label-close { display: none; }
 .readme-toggle.is-open > .readme-summary .label-open { display: none; }
 .readme-toggle.is-open > .readme-summary .label-close { display: inline; }
