@@ -134,10 +134,10 @@ body_class: blogposts-index
     </div>
     <div class="timeline-org">Institute of Mathematical Statistics &middot; Split, Kroati&euml; &middot; eigen lezing</div>
     <div class="readme-toggle">
-      <button type="button" class="readme-summary" aria-expanded="false">
+      <button type="button" class="readme-summary" aria-expanded="false" aria-controls="timeline-detail-1">
         <span class="label-open">+ Details tonen</span><span class="label-close">&minus; Details verbergen</span>
       </button>
-      <div class="readme-collapse">
+      <div class="readme-collapse" id="timeline-detail-1">
         <div class="readme">
           <p>
             We breiden de theorie van Tukey-diepte uit naar absoluut reguliere (\(\beta\)-mixing)
@@ -160,10 +160,10 @@ body_class: blogposts-index
     </div>
     <div class="timeline-org">Delft Institute of Applied Mathematics (DIAM), TU Delft &middot; Mondai, Delft, Nederland &middot; 09:00&ndash;17:00</div>
     <div class="readme-toggle">
-      <button type="button" class="readme-summary" aria-expanded="false">
+      <button type="button" class="readme-summary" aria-expanded="false" aria-controls="timeline-detail-2">
         <span class="label-open">+ Details tonen</span><span class="label-close">&minus; Details verbergen</span>
       </button>
-      <div class="readme-collapse">
+      <div class="readme-collapse" id="timeline-detail-2">
         <div class="readme">
           <p>
             De vijfde Finance Research Day, georganiseerd door DIAM aan de TU Delft, waar academici,
@@ -182,10 +182,10 @@ body_class: blogposts-index
     </div>
     <div class="timeline-org">STAR &middot; Stochastics Theoretical and Applied Research &middot; Lunteren, Nederland</div>
     <div class="readme-toggle">
-      <button type="button" class="readme-summary" aria-expanded="false">
+      <button type="button" class="readme-summary" aria-expanded="false" aria-controls="timeline-detail-3">
         <span class="label-open">+ Details tonen</span><span class="label-close">&minus; Details verbergen</span>
       </button>
-      <div class="readme-collapse">
+      <div class="readme-collapse" id="timeline-detail-3">
         <div class="readme">
           <p>
             STAR Lunteren is de belangrijkste jaarlijkse bijeenkomst voor onderzoekers in kansrekening en
@@ -205,10 +205,10 @@ body_class: blogposts-index
     </div>
     <div class="timeline-org">STAR &middot; Stochastics Theoretical and Applied Research &middot; Lunteren, Nederland</div>
     <div class="readme-toggle">
-      <button type="button" class="readme-summary" aria-expanded="false">
+      <button type="button" class="readme-summary" aria-expanded="false" aria-controls="timeline-detail-4">
         <span class="label-open">+ Details tonen</span><span class="label-close">&minus; Details verbergen</span>
       </button>
-      <div class="readme-collapse">
+      <div class="readme-collapse" id="timeline-detail-4">
         <div class="readme">
           <p>
             Poster gepresenteerd over gezamenlijk werk met Dr. A.M. D&uuml;rre naar Tukey-diepte onder
@@ -228,10 +228,10 @@ body_class: blogposts-index
     </div>
     <div class="timeline-org">University of Amsterdam &middot; Amsterdam, Nederland</div>
     <div class="readme-toggle">
-      <button type="button" class="readme-summary" aria-expanded="false">
+      <button type="button" class="readme-summary" aria-expanded="false" aria-controls="timeline-detail-5">
         <span class="label-open">+ Details tonen</span><span class="label-close">&minus; Details verbergen</span>
       </button>
-      <div class="readme-collapse">
+      <div class="readme-collapse" id="timeline-detail-5">
         <div class="readme">
           <p>
             Lezingen over functionele schatting van optieprijsmodellen door Evgenii Vladimirov, waardering van
@@ -250,10 +250,10 @@ body_class: blogposts-index
     </div>
     <div class="timeline-org">Delft Institute of Applied Mathematics (DIAM), TU Delft &middot; Delft, Nederland</div>
     <div class="readme-toggle">
-      <button type="button" class="readme-summary" aria-expanded="false">
+      <button type="button" class="readme-summary" aria-expanded="false" aria-controls="timeline-detail-6">
         <span class="label-open">+ Details tonen</span><span class="label-close">&minus; Details verbergen</span>
       </button>
-      <div class="readme-collapse">
+      <div class="readme-collapse" id="timeline-detail-6">
         <div class="readme">
           <p>
             De vierde Finance Research Day van DIAM aan de TU Delft: een dag met een mix van academische
@@ -272,10 +272,10 @@ body_class: blogposts-index
     </div>
     <div class="timeline-org">STAR &middot; Stochastics Theoretical and Applied Research &middot; Lunteren, Nederland</div>
     <div class="readme-toggle">
-      <button type="button" class="readme-summary" aria-expanded="false">
+      <button type="button" class="readme-summary" aria-expanded="false" aria-controls="timeline-detail-7">
         <span class="label-open">+ Details tonen</span><span class="label-close">&minus; Details verbergen</span>
       </button>
-      <div class="readme-collapse">
+      <div class="readme-collapse" id="timeline-detail-7">
         <div class="readme">
           <p>
             Poster gepresenteerd over maximal inequalities en concentration of measure onder absolute
@@ -300,10 +300,10 @@ body_class: blogposts-index
     </div>
     <div class="timeline-org">Leiden, Nederland &middot; eigen lezing</div>
     <div class="readme-toggle">
-      <button type="button" class="readme-summary" aria-expanded="false">
+      <button type="button" class="readme-summary" aria-expanded="false" aria-controls="timeline-detail-8">
         <span class="label-open">+ Details tonen</span><span class="label-close">&minus; Details verbergen</span>
       </button>
-      <div class="readme-collapse">
+      <div class="readme-collapse" id="timeline-detail-8">
         <div class="readme">
           <p>
             Een lezing over maximal moment inequalities voor sommen van toevalsvariabelen onder absolute
@@ -322,10 +322,10 @@ body_class: blogposts-index
     </div>
     <div class="timeline-org">Susanne Ditlevsen (University of Copenhagen) en Johannes Ruf (London School of Economics) &middot; Vrije Universiteit Amsterdam, zaal HG-15A16</div>
     <div class="readme-toggle">
-      <button type="button" class="readme-summary" aria-expanded="false">
+      <button type="button" class="readme-summary" aria-expanded="false" aria-controls="timeline-detail-9">
         <span class="label-open">+ Details tonen</span><span class="label-close">&minus; Details verbergen</span>
       </button>
-      <div class="readme-collapse">
+      <div class="readme-collapse" id="timeline-detail-9">
         <div class="readme">
           <p>
             Een introductielezing en een verdiepende lezing van zowel Susanne Ditlevsen als Johannes Ruf, van
@@ -343,10 +343,10 @@ body_class: blogposts-index
     </div>
     <div class="timeline-org">Leiden, Nederland &middot; eigen lezing</div>
     <div class="readme-toggle">
-      <button type="button" class="readme-summary" aria-expanded="false">
+      <button type="button" class="readme-summary" aria-expanded="false" aria-controls="timeline-detail-10">
         <span class="label-open">+ Details tonen</span><span class="label-close">&minus; Details verbergen</span>
       </button>
-      <div class="readme-collapse">
+      <div class="readme-collapse" id="timeline-detail-10">
         <div class="readme">
           <p>
             Een lezing gegeven met als titel &ldquo;Maximal and concentration inequalities for mixing empirical
@@ -367,10 +367,10 @@ body_class: blogposts-index
     </div>
     <div class="timeline-org">Jacob Fox (Stanford University) &middot; Cambridge, Massachusetts, Verenigde Staten</div>
     <div class="readme-toggle">
-      <button type="button" class="readme-summary" aria-expanded="false">
+      <button type="button" class="readme-summary" aria-expanded="false" aria-controls="timeline-detail-11">
         <span class="label-open">+ Details tonen</span><span class="label-close">&minus; Details verbergen</span>
       </button>
-      <div class="readme-collapse">
+      <div class="readme-collapse" id="timeline-detail-11">
         <div class="readme">
           <p>
             Een lezing over een nieuwe constructie die laat zien dat, zodra drie kleuren zijn toegestaan, de
@@ -424,10 +424,10 @@ body_class: blogposts-index
     </div>
     <div class="timeline-org">Matthew Nicoletti (Stanford University) &middot; Cambridge, Massachusetts, Verenigde Staten</div>
     <div class="readme-toggle">
-      <button type="button" class="readme-summary" aria-expanded="false">
+      <button type="button" class="readme-summary" aria-expanded="false" aria-controls="timeline-detail-12">
         <span class="label-open">+ Details tonen</span><span class="label-close">&minus; Details verbergen</span>
       </button>
-      <div class="readme-collapse">
+      <div class="readme-collapse" id="timeline-detail-12">
         <div class="readme">
           <p>
             Een lezing over gezamenlijk werk met Amol Aggarwal, die laat zien dat het Toda-rooster, een
@@ -483,10 +483,10 @@ body_class: blogposts-index
     </div>
     <div class="timeline-org">Wunder Fund &middot; Virtueel</div>
     <div class="readme-toggle">
-      <button type="button" class="readme-summary" aria-expanded="false">
+      <button type="button" class="readme-summary" aria-expanded="false" aria-controls="timeline-detail-13">
         <span class="label-open">+ Details tonen</span><span class="label-close">&minus; Details verbergen</span>
       </button>
-      <div class="readme-collapse">
+      <div class="readme-collapse" id="timeline-detail-13">
         <div class="readme">
           <p>
             Een sequence-modeling-wedstrijd georganiseerd door Wunder Fund: voorspel toekomstige
@@ -508,10 +508,10 @@ body_class: blogposts-index
     </div>
     <div class="timeline-org">Akuna Capital &middot; Virtueel</div>
     <div class="readme-toggle">
-      <button type="button" class="readme-summary" aria-expanded="false">
+      <button type="button" class="readme-summary" aria-expanded="false" aria-controls="timeline-detail-14">
         <span class="label-open">+ Details tonen</span><span class="label-close">&minus; Details verbergen</span>
       </button>
-      <div class="readme-collapse">
+      <div class="readme-collapse" id="timeline-detail-14">
         <div class="readme">
           <p>
             Een week lange virtuele market-makingwedstrijd: deelnemers schrijven een tradingbot in Python die
