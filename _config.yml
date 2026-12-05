@@ -8,8 +8,6 @@ linkedin: daanzunnenberg
 scholar: JLg2KjEAAAAJ
 
 markdown: kramdown
-plugins:
-  - jekyll-seo-tag
 
 exclude:
   - README.md
