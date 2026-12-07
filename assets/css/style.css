@@ -1670,7 +1670,11 @@ a:hover { color: var(--blue-300); }
 
 .pub-venue {
   margin: 2px 0 0;
-  color: var(--ink-faint);
+  /* Slightly darker than --ink-faint: at this text size, --ink-faint
+     measures ~3.6:1 against the page background, under the 4.5:1 WCAG AA
+     minimum for normal text. This shade clears it while staying close
+     to the original faint look. */
+  color: #666a71;
   font-style: italic;
 }
 
